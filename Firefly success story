@@ -1,0 +1,33 @@
+Accelerating Engineering Collaboration and Product Governance with PTC Windchill
+
+Implemented by Unosim Technologies LLP
+
+Executive Overview
+
+Firefly Fire Pumps Pvt. Ltd.—India’s largest manufacturer and exporter of mission-critical firefighting pumps—partnered with Unosim Technologies LLP to deploy PTC Windchill PLM. By replacing decentralized folders and manual change cycles with a single digital source of truth, Firefly streamlined multi-level Bill of Materials (BOM) management, accelerated engineering turnaround times, and established a scalable digital foundation for global growth.
+
+About Firefly Fire Pumps Pvt. Ltd.
+
+Established in 1963, Firefly Fire Pumps Pvt. Ltd. has built a premier global reputation across India and more than 60 countries. The company engineers high-reliability firefighting equipment—including vehicle-mounted, portable, skid-mounted, and trailer-mounted fire pumps—customized for demanding municipal, industrial, and defense applications.
+
+The Challenge: Managing Complexity at Scale
+
+As Firefly’s global footprint and custom product variants expanded, legacy data practices created critical operational bottlenecks:
+• Fragmented Product Data: CAD files and engineering documentation were scattered across shared folders, leading to data duplication and difficulty maintaining a unified part numbering scheme.
+• Limited Revision Visibility: Cross-functional teams struggled to quickly locate and verify the latest approved product definitions and multi-level BOMs.
+• Sluggish Change Cycles: Paper-based Engineering Change Requests (ECRs), Engineering Change Notices (ECNs), and manual approval workflows slowed down product updates and delayed manufacturing handoffs.
+• Access & Governance Gaps: Enforcing strict revision control and secure, role-based data access across growing teams required significant manual effort.
+
+The Solution: A Unified PLM Foundation
+
+To modernize its product development lifecycle without disrupting ongoing operations, Firefly collaborated with trusted PTC partner Unosim Technologies LLP to implement PTC Windchill PLM alongside its existing design environment.
+Unosim aligned Windchill’s core capabilities directly with Firefly’s engineering workflows to consolidate fragmented assets into one structured, centralized platform.
+
+Key Outcomes & Business Value
+
+With PTC Windchill in place, Firefly transformed how engineering, manufacturing, and management teams collaborate:
+1. Single Digital Source of Truth: Centralized CAD data, standardized part numbering, and accurate multi-level BOMs eliminated data duplication and maximized component reuse across pump families.
+2. Strict Lifecycle & Revision Control: Automated state governance clearly separates in-work, under-review, and released designs, ensuring teams always build from approved records.
+3. Automated, Traceable Change Management: Digital ECR and ECN workflows replaced slow paper trails with auditable, real-time review and approval cycles—drastically cutting engineering turnaround times.
+4. Secure Cross-Functional Collaboration: Role-based access controls empower authorized stakeholders across departments to securely retrieve accurate product data on demand.
+5. Enterprise Future Readiness: The scalable PLM architecture provides a connected digital thread ready for continuous process maturity and seamless integration with downstream enterprise systems such as ERP.
